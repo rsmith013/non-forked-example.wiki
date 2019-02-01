@@ -1,3 +1,2 @@
 
-***
 Example WIKI page
